@@ -1,6 +1,6 @@
 ---
 layout: layout.liquid
-title: Jonathan Favorite Games
+title: Jonathan's Favorite Games
 permalink: /games/
 ---
 
