@@ -8,16 +8,12 @@ permalink: /games/
 
 Games are an important part of my life and work. I make time for games daily and enjoy them as a way to practice <a href="https://jonathanwold.com/luck-skill-and-effort/#values">my personal values</a>. 
 
-Games I currently enjoy playing the most:
+For 2026, I wrote <a href="https://jonathanwold.com/blog/top-20-games-of-2026/">a recap of my favorite games of the year</a> that I may do again next year. 
 
-* <a href="https://store.steampowered.com/app/2868840/Slay_the_Spire_2/">Slay the Spire 2</a> - A delightfully hard deck builder on Steam.
-* <a href="https://supercell.com/en/games/brawlstars/">Brawl Stars</a> - An arena game I play with our kids.
-* <a href="https://polytopia.io/">Polytopia</a> - A turn-based strategy game I play with friends.
+My current "Top 5" includes:
 
-
-Games I enjoy watching and sometimes playing:
-
-* Starcraft 2 - Thanks to <a href="https://www.youtube.com/@WinterStarcraft">WinterGaming on YouTube</a>.
-* Age of Empires - Thanks to my deep love for the series and <a href="https://www.youtube.com/@T90Official">T90 on YouTube</a>.
-
-And, a couple of times per year, I love Twilight Imperium with friends.
+1. <a href="https://store.steampowered.com/app/2868840/Slay_the_Spire_2/">Slay the Spire 2</a> - A delightfully brutal deck builder with a fantastic co-op mode.
+2. <a href="https://polytopia.io/">Polytopia</a> - A turn-based strategy game best played with friends.
+3. <a href="https://ageofempires.com">Age of Empires</a> - The best series of all time, also best played with friends.
+4. <a href="https://www.fantasyflightgames.com/product/twilight-imperium-fourth-edition/">Twilight Imperium</a> - A recent entry into my "Top 5", only playable with friends.
+5. <a href="https://www.stardewvalley.net/">Stardew Valley</a> - The best cozy game of all time with fantastic co-op mode.

@@ -11,8 +11,8 @@ The "golden ratio" design is something I first attempted <a href="https://web.ar
 The tools and resources I use include:
 
 * Nova - My current code-editor of choice on the Mac.
-* Claude Code - For questions and wrangling. 
-* ChatGPT - For image generation.
+* Conductor - For handling behind-the-scenes wrangling.
+* ChatGPT - For occasional image generation.
 * GitHub - For keeping track of my codebase.
 * Eleventy - For static site generating. 
 * Convesio - Hosting for this static site and my WordPress blog.
